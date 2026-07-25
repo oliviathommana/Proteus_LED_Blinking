@@ -1,0 +1,3 @@
+HEX Generation:
+Open Arduino IDE > Sketch > Export Compiled Binary.
+The .hex file is created in the sketch folder.
